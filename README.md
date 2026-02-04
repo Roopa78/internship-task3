@@ -1,0 +1,13 @@
+Day3 - 04/02/2026
+Task3:
+Provision an EC2 instance and create a .pem file through Terraform, and managed by Terraform 
+Using the module structure, Prvisioned EC2 instance and also created .pem file.
+ - ssh into that instance, installed strapi app, and run
+ - Used t3.medium because strapi app requires more than 1GB.
+Loom video for ec2 instance provisioning using Terraform: https://www.loom.com/share/48e7e05623774c76bf2410c75fecc7ee
+
+Created a new git repo and pushed code into git
+But doesn't pushed .pem file for security purpose only pushes .tf and .gitignore to repo
+Created another branch called feature, created Readmd file in it, and it is also pushed to the main repo.
+Created PR for that: https://github.com/Roopa78/internship-task3/pull/1
+
